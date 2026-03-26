@@ -228,6 +228,7 @@ Note: Approaches discussed here primarily focus on LLM architecture search, and 
 | LLM-Connect4 | [Large Language Model-based Test Case Generation for GP Agents](https://dl.acm.org/doi/abs/10.1145/3638529.3654056) | GECCO | 2024 | [Python](https://github.com/gpietrop/LLM-Connect4) | Software Testing |
 | pytLMtester | [LLM-enhanced Evolutionary Test Generation for Untyped Languages](https://link.springer.com/article/10.1007/s10515-025-00496-7) |  Automated Software Engineering | 2025 | [Python](https://github.com/yyyrf/pytLMtester) | Software Testing |
 | SBSE | [Search-based Optimisation of LLM Learning Shots for Story Point Estimation](https://dl.acm.org/doi/abs/10.1007/978-3-031-48796-5_9) | SSBSE | 2023 | N/A | Software Project Planning |
+| AIDE | [AIDE: AI-Driven Exploration in the Space of Code](https://arxiv.org/abs/2502.13138) | arXiv | 2025 | [Python](https://github.com/WecoAI/aideml) | Automated ML Engineering |
 
 ### Neural Architecture Search
 
